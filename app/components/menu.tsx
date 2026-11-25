@@ -11,7 +11,7 @@ export default function Mymenu(){
   const navLinks = [
     { name: 'หน้าแรก', href: '#home' },
     { name: 'บริการของเรา', href: '#services' },
-    { name: 'เกี่ยวกับเรา', href: '#about' },
+    { name: 'Supervisor', href: '/Supervisor' },
     { name: 'ติดต่อเรา', href: '#contact' },
   ];
 

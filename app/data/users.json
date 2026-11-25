@@ -1,0 +1,44 @@
+[
+    {
+        "userId": 1,
+        "userFullname": "Somchai Jaidee",
+        "userEmail": "Somchai.jai@Gmail.com",
+        "userAvatar": "/images/Profile_1.jpg",
+        "userRole": "adminstrator",
+        "userAtive": true       
+    },
+    {
+            
+        "userId": 2,
+        "userFullname": "Somsong Jaidee",
+        "userEmail": "Somsong.jai@Gmail.com",
+        "userAvatar": "/images/Profile_2.jpg",
+        "userRole": "user",
+        "userAtive": true       
+    
+    },
+    {
+        "userId": 3,
+        "userFullname": "Sompong Jaidee",
+        "userEmail": "Sompong.jai@Gmail.com",
+        "userAvatar": "/images/Profile_3.jpg",
+        "userRole": "employee",
+        "userAtive": true       
+    },
+    {
+        "userId": 4,
+        "userFullname": "Somsak Jaidee",
+        "userEmail": "Somsak.jai@Gmail.com",
+        "userAvatar": "/images/Profile_4.jpg",
+        "userRole": "Supervisor",
+        "userAtive": true       
+    },
+    {
+        "userId": 5,
+        "userFullname": "Pattawee Jaidee",
+        "userEmail": "Pattawee.jai@Gmail.com",
+        "userAvatar": "/images/Profile_5.jpg",
+        "userRole": "Staff",
+        "userAtive": true       
+    }
+]
